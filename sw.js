@@ -1,5 +1,5 @@
-// cargaran-tap-empire-v1 — minimal app-shell service worker (cache-first).
-const CACHE = 'cargaran-tap-empire-v1';
+// cargaran-tap-empire-v2 — minimal app-shell service worker (cache-first).
+const CACHE = 'cargaran-tap-empire-v2';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 
 self.addEventListener('install', (event) => {
